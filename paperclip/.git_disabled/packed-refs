@@ -1,0 +1,486 @@
+# pack-refs with: peeled fully-peeled sorted 
+9c4524ae86ff48b53c69db4648a75174c543db15 refs/remotes/origin/PAP-1019-make-a-plan-for-first-class-blockers-wake-on-subtasks-done
+ff9df1bfb7838ce3743ae324ec6b92614dc5155f refs/remotes/origin/PAP-806-telemetry-implementation-in-paperclip-plan
+52349ccfdd74881de5ed78f31e2b9f7a157721f7 refs/remotes/origin/PAP-874-chat-speed-issues
+2e563ccd50213b89c91e025b67bcad8150f2b953 refs/remotes/origin/PAP-878-create-a-mine-tab-in-inbox
+d14fb851f9fc0c0edb953e6150b6e3d185c5975b refs/remotes/origin/PAP-880-thumbs-capture-for-evals-feature-pr
+90889c12d8db8a0dc745fc111b25142e41a21d94 refs/remotes/origin/PAP-881-document-revisions-bulid-it
+b5efd8b435e572700a24e394ec5039d45cf76975 refs/remotes/origin/PAP-987-pr-1001-vite-hmr
+944a72447a08c57c9a7b2b5714c112edec21632b refs/remotes/origin/PAPA-40-copying-agent-root-path-is-failing
+ad8ef14a5048e435e21b1ce5b326ebe0b6240588 refs/remotes/origin/PAPA-41-add-package-files-to-codeowners
+c041fee6fc6ab126472850db1d12a815554093d5 refs/remotes/origin/PAPA-42-add-model-used-to-pr-template-and-checklist
+7917fa6c5ca0851f72a821c3d2e5e9f21a52c9c3 refs/remotes/origin/PAPA-43-make-inline-markdown-editor-for-agents-md-and-other-agent-files-monospace-type
+8306e30506928adc61d6e8c8bed2dc7024ae14f7 refs/remotes/origin/PAPA-44-autoformat-pasted-markdown-in-inline-editor
+347f38019f3207ed91496ccaf6b78f8f8253c4db refs/remotes/origin/PAPA-45-update-contributing-md-to-reference-pull_request_template-md-greptile-and-tests
+d12650e5ac28cd35d468982504837b5c0dda7b5a refs/remotes/origin/PAPA-46-why-did-this-issue-succeed-without-following-my-instructions
+02196b1e11bf3dcf6f41275ea83c9e87952477bc refs/remotes/origin/PAPA-47-fix-this-visual-bug
+caef115b9551c02fb4476229175109db01cc41f2 refs/remotes/origin/chore/refresh-lockfile
+511158556c51872e95bc02a3163ac793aeb8caaf refs/remotes/origin/chore/update-v2026-403-0-release-notes
+fbf9d5714f16891d9ec8a3842da8ff4e04776248 refs/remotes/origin/codex/pr-report-skill
+db81a0638671e1b0f95d4011b45c505dd0d485bf refs/remotes/origin/docs/agent-evals-framework-plan
+49fa6c8b6c2076fdaabe35ecd90bab6c15401a98 refs/remotes/origin/docs/board-operator-delegation
+52b12784a04706efce9a6013bc7f665126c849b2 refs/remotes/origin/docs/maintenance-20260316
+562638042d1e8a1084b9c0e29a7a8aa3cd927b85 refs/remotes/origin/docs/maintenance-20260326
+844b6dfd705af251ee54e8ce16c5647415d76a2d refs/remotes/origin/docs/maintenance-20260326-public
+11ff24cd224a0dcd66aa45b2dddf0bcff0c00036 refs/remotes/origin/docs/maintenance-20260327-public
+01d254c784622c1ea35f6afaf72ddd65e5897c3c refs/remotes/origin/docs/maintenance-20260328-public
+e2f02415332bd2d1ea8736132143e6a908066975 refs/remotes/origin/docs/organize-and-date-plans
+2c5e48993df072c1874de9d71066a1197123d9e2 refs/remotes/origin/docs/product-and-features-plan
+84ef17bf85c94366f0f531455ae5586e7e9a2d69 refs/remotes/origin/dotta
+65779cd894356b5134b787da187f74d6865629ad refs/remotes/origin/dotta-march-17-updates
+1c7a8246b5217314a74a70fd43da4b76e36c5865 refs/remotes/origin/dotta-memory-and-prompts
+8360b2e3e3764f1fb65e839f09b880761d5518ac refs/remotes/origin/dotta-releases
+a825f96509493f8dbaf2a50906102a2cd447233c refs/remotes/origin/dotta-sunday-ui-updates
+a82f9ec7eb3347ad68ca7dfe36874ced784121c1 refs/remotes/origin/feat/PAPA-16-idle-timeout-reaper
+4ad92799e154d15f755ddf90f4d438d2592e94c1 refs/remotes/origin/feat/adapter-billing-mode-override
+cb30863067ea10d640188f0321aee97b98d6e949 refs/remotes/origin/feat/screenshot-utility
+d388255e6672d9a0ff74c672ec143912ac27047a refs/remotes/origin/feat/worktree-and-routing-polish
+77af1ae544c21a123140b4785bf68c310d2f11ef refs/remotes/origin/feat/worktree-cleanup-and-env
+360a7fc17b3c2d286769c57ab0494efc4b28f0dc refs/remotes/origin/feature/dev-restart-log-censor-followups
+0f4a5716eac5f6de9082fc23d6b1682c351ee3a9 refs/remotes/origin/feature/inbox-heartbeat-company-skills
+4cfbeaba9db3f01776eea5b44d569fd6d07f976c refs/remotes/origin/feature/plugin-runtime-instance-cleanup
+8fbbc4ada6ca36fa65322c7c615ebd79131cdb8f refs/remotes/origin/feature/upgraded-costs-and-budgeting
+b0b7ec779a28a8d39ce826d24c0530872f2d9c94 refs/remotes/origin/feature/workspace-runtime-support
+193b7c057063253dab9f2d59a51c85259ae7a409 refs/remotes/origin/feature/worktree-init-copy-hooks
+12216b5cc60334cb5d30604f3b3a73dd5a6ed241 refs/remotes/origin/feature/worktree-rebind-seeded-workspaces
+deec68ab163a9726bc99307654d65fdcb17ad9c2 refs/remotes/origin/feature/worktree-seed-secrets-key
+b7547521643a028ccb9639ecab632ed6fdfef88a refs/remotes/origin/feature/worktree-support
+9b5a40437972b5324e8bc3fde20b7c00172bd255 refs/remotes/origin/fix/PAPA-28-inbox-ordering
+a613435249faaa46f9d9c49c79be8800e27b40ae refs/remotes/origin/fix/approval-service-idempotency
+21f7adbe457433f307326844a590f78b9e89173e refs/remotes/origin/fix/canary-version-after-partial-publish
+da2c15905a8ac58632fe4be33b19c031b6f6eed8 refs/remotes/origin/fix/codex-managed-home-followups
+56aeddfa1cf25dfd98248b4fa08e2f95343b1061 refs/remotes/origin/fix/dev-migration-flow
+24d6e3a543a7dfb8ceb0c2e099b0e2c5a18db78b refs/remotes/origin/fix/embedded-postgres-initdbflags
+bbd759c0ff2f5a670c137e0beb7111b86b14d41f refs/remotes/origin/fix/feedback-row-run-link
+e13c3f7c6c8f6907f316c008581d1d6f8f1be6dd refs/remotes/origin/fix/feedback-test-uuid-redaction
+528f836e7174e87053fb823341bdf14e128d32a2 refs/remotes/origin/fix/github-release-origin-remote
+68b2fe20bb45eddcf102a892d4b16f441a90bfa9 refs/remotes/origin/fix/inbox-last-activity-ordering
+d19ff3f4dd2fc7d77d2e9c21cec32d2a21e0f5ff refs/remotes/origin/fix/issue-runs-heartbeat-regressions
+0036f0e9a10c065e1d587b9103a69b4b70bc57fa refs/remotes/origin/fix/npm-provenance-package-metadata
+9ddf960312d53052762474d592fe3af4b7c4b1ce refs/remotes/origin/fix/project-description-mentions
+c8ab70f2cecc1de7875cbd8dfb1c4cfb95c5726c refs/remotes/origin/fix/revert-paperclipai-script-path-clean
+825d2b4759032be990d9e0461a9d98661b793880 refs/remotes/origin/fix/sidebar-scrollbar-hover-track
+41eb8e51e33610d3b7095abfa2b5adf2c1ff35af refs/remotes/origin/fix/ui-routing-and-assignee-polish
+94d4a01b76dd9f05dc8487009217ea8921adfdb7 refs/remotes/origin/fix/unified-toggle-mobile
+88da68d8a2b02cc08b085ea3fb3936658e7def10 refs/remotes/origin/fix/workspace-warnings-stdout
+5e23e87fffa350ca210a3a7a59c29c3d7e191a67 refs/remotes/origin/fix/worktree-auto-detect-default-branch
+d47ec56ecaf0bc96087de977e2cd675b3d384c5d refs/remotes/origin/fix/worktree-merge-history-migrations
+626a8f1976c7638bf23e35a8b0fb58f317492ff5 refs/remotes/origin/fix/worktree-seed-and-env-quoting
+cce9941464b4107b66ba02918f62689a54954a8d refs/remotes/origin/fix/worktree-ui-branding
+6c8569156c60ab28ce531e25adbe15e8d69ae770 refs/remotes/origin/master
+4d4d0447cd9a8385903194c9cc28bf24c9fd0eba refs/remotes/origin/openclawgateway
+a7cfbc98f35f05e146f97530062778c165f8118d refs/remotes/origin/pap-1007-operator-polish
+2c75c8a1ec4e28adcbe569cdf161bd06d81c8dce refs/remotes/origin/pap-1007-publishing-docs
+477ef78fedfd6a4f3f1d77085f67cdb3532185d3 refs/remotes/origin/pap-1007-workspace-followups
+833842b391b0a48f6eb3cbb1faa121b8b33c169b refs/remotes/origin/pap-1078-inbox-operator-polish
+fb3b57ab1f96a14fbd2ded311c31a34ec765cd5f refs/remotes/origin/pap-1078-qol-fixes
+fd6cfc7149b014759fb60a76619d643e09ff1f79 refs/remotes/origin/pap-1078-workspaces-routines
+5310bbd4d85753124813e43e5da320c9cf031be6 refs/remotes/origin/pap-979-board-ux
+fc2be204e23c665940b041bfbf7c3c01a770245e refs/remotes/origin/pap-979-cli-onboarding
+c54b985d9fcc2791608476bfaf9d4fd10dbf1d61 refs/remotes/origin/pap-979-commit-metrics
+4d61dbfd34389a4723d6ae3df22df53501b42c71 refs/remotes/origin/pap-979-runtime-workspaces
+9a48090a17e03e634b17e2ed67ae7ddd5074888e refs/remotes/origin/pap-feedback-trace-export-fixes
+7809405e8fa8bf27fba43c7398624360d143f2f9 refs/remotes/origin/paperclip-better-onboarding
+f4803291b847ce79f21029644a6c3821d78b15b4 refs/remotes/origin/paperclip-company-import-export
+bc12f08c665698fbfcec08a721d6421139554ddc refs/remotes/origin/paperclip-issue-documents
+819413299692496e4ef9e9e72bfcdd823b3d3152 refs/remotes/origin/paperclip-nicer-runlogs-formats
+df6453033396b52f8400e4cc2e7a44ad550fd72c refs/remotes/origin/paperclip-routines
+2a56f4134e72920746ab8fe8ce8bdb8a7c59369d refs/remotes/origin/paperclip-subissues
+a393db78b40cac03ccc4eeba470e8c5edd21971d refs/remotes/origin/paperclip-token-optimization
+6b6ecf2377aaede642ef4c96cac8d51645e41d38 refs/remotes/origin/paperclip-worktree-dynamics
+32bdcf1dca5cbf649928800feb58815fbafa927d refs/remotes/origin/paperclip_instance_sidebar
+3e8993b4495c1add9811d638f0820b0c0fa133eb refs/remotes/origin/paperclip_instance_sidebar_v2
+83efe2a274eb25b65479c47a71e08d42176d4fd2 refs/remotes/origin/pr-255
+c19208010a0ada02cee323b7959e5370ee083075 refs/remotes/origin/pr/master-pre-rebind-recovery
+7f9a76411aa12f7b89ef6a8bed2f76080a6ad157 refs/remotes/origin/pr/pap-768-board-cli-auth
+f23d611d0ce06f1712c3a1479a54284e2702ff96 refs/remotes/origin/pr/pap-768-company-import-safe-imports
+5dfdbe91bbfc9f7d0804ff4b54e597bade7db7cc refs/remotes/origin/pr/pap-768-merge-history
+c8f8f6752fb14a1a7a5d2658fb27a22588b1db9c refs/remotes/origin/pr/pap-795-agent-runtime
+87b3cacc8fc8380c52fff04cbc3a4aa674bdbd47 refs/remotes/origin/pr/pap-795-company-portability
+22067c7d1db980ecafb20142f8e3c9057121c29c refs/remotes/origin/pr/pap-795-ui-polish
+a3f4e6f56c6aaa0ab851a2ae1737d88fb19a529d refs/remotes/origin/pr/pap-803-agent-instructions-tab-reset
+08bdc3d28e163c86bf3f6aa5cf25041eb3e927f9 refs/remotes/origin/pr/pap-803-imported-agent-frontmatter
+7c54b6e9e3ecf9678791dcb22959ade0fa383835 refs/remotes/origin/pr/pap-803-mention-aware-link-node
+3447e2087a69bdecd1bbe99a082eedeb6e42bbc7 refs/remotes/origin/pr/pap-817-agent-mention-pill-alignment
+5561a9c17f755a1365f0c7913960a44fe9c1df84 refs/remotes/origin/pr/pap-817-cli-api-connection-errors
+4b668379bc07ecd9f226c971b6a8cdab66b26a14 refs/remotes/origin/pr/pap-817-embedded-postgres-docker-initdb
+c4838cca6ec2f221be8d1c5bef91703e87b5c3e1 refs/remotes/origin/pr/pap-817-inline-join-requests-inbox
+44fbf8310663d2d4d050cd33c1cb3989dad598a8 refs/remotes/origin/pr/pap-817-join-request-task-assignment-grants
+eb73fc747a60f4b1eed5721b903ef5b48d027137 refs/remotes/origin/pr/pap-817-onboarding-goal-context
+67841a0c6db65a8b78e247b34ba047f6b96482cd refs/remotes/origin/pr/pap-817-remove-instructions-log
+96373518801feb8003187e848ccde6b2a99ffd2d refs/remotes/origin/pr/pap-849-release-changelog
+eaa765118fcc85a8609f20f93fc2f34f30db9b61 refs/remotes/origin/pr/pap-891-docs-refresh
+ed62d58cb2a37b2468fb7d3e9cd089ac6e495500 refs/remotes/origin/pr/pap-891-opencode-headless-prompts
+874fe5ec7db203fbc69e06e95be72040029bcb18 refs/remotes/origin/pr/pap-891-release-automation-followups
+ab0d04ff7aa85ec9ef8b9c2c56ade9ecc2943e81 refs/remotes/origin/pr/pap-891-ui-polish
+3c1ebed5395c4b0e609733e63c7803fdfeac5dee refs/remotes/origin/pr/pap-891-worktree-reliability
+d9492f02d6fda9873712b88c03fbbf0788020ad7 refs/remotes/origin/public/inbox-runs-worktree-history
+472322de24134cbbdea46a92f69bb0f8c746c538 refs/remotes/origin/public/worktree-pnpm-install
+62e8fd494fa2fcf9327b21b0921838f3aa836c5f refs/remotes/origin/release-automation-calver
+2601de439d42da83c4d33ed00c52012e60ae6ddc refs/remotes/origin/release-automation-followups
+605b21d5deae5c9a77e4fb311ca4ee82cfe43e61 refs/remotes/origin/release-automation-followups-docker-smoke
+78c714c29ac9aa1a8ca85aebe48f7f1ee7e57e4d refs/remotes/origin/release-note-2026-318-0
+cbbf695c35e56bfd4b12b01a15e1e8062f883964 refs/remotes/origin/release/0.3.0
+63c62e3ada077bac45292f3d2779bd48a8831cda refs/remotes/origin/release/0.3.1
+b888f92718d3d0f353e8f27c8a0eb5131d35b5c7 refs/remotes/origin/revert-pr-707
+e168dc7b976908e5eef099bdb10872748b28636b refs/remotes/origin/skill/update-paperclip-skill-md
+b6e144a611c894b046eb403d099c0b76f254152b refs/remotes/origin/sockmonster-UX-experimentation
+29a743cb9e3601a7896c89875609df3a6968fe8b refs/remotes/origin/split/agent-skill-resolution
+69b9e45eaf923df4c8e8694e6c30387e4094d11c refs/remotes/origin/split/docs-sidebar-link
+19f4a78f4a8109770ae352016f88453a53bc6e18 refs/remotes/origin/split/release-smoke-calver
+2c05c2c0ac2387243ea58fc8bb0fe1a20c53d2bc refs/remotes/origin/split/ui-onboarding-inbox-agent-details
+979ae17496d578af44402d0e834490eb5926498b refs/tags/@paperclipai/adapter-claude-local@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+59fb3904deee9bbb0e14cb67e3a2723c4cc90584 refs/tags/@paperclipai/adapter-claude-local@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+50f283cb198aacefe660d58da2ee0142ea6cadad refs/tags/@paperclipai/adapter-claude-local@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+1cf2f26ec3d80e17c91eaf42f4cd47037fa1c733 refs/tags/@paperclipai/adapter-claude-local@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+ea37a85bccf535478b6121d4f7952118ec89e149 refs/tags/@paperclipai/adapter-claude-local@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+b7f33996b6a546a7ea113cc3af73d11ec6b6e2a1 refs/tags/@paperclipai/adapter-claude-local@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+cdadf1ca5e4d5165b99b65660784b5fd8f41a4ee refs/tags/@paperclipai/adapter-claude-local@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+4ff2aac1f06115d991636d1f6606eedd0e747dab refs/tags/@paperclipai/adapter-claude-local@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+d8f0d11f41f4b106110d511aedf9d9c275495f28 refs/tags/@paperclipai/adapter-claude-local@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+5a1e7ed5b237c85c8518ea019004772084371243 refs/tags/@paperclipai/adapter-claude-local@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+572330daa4988c866fe59e294eda23dd28e557ff refs/tags/@paperclipai/adapter-claude-local@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+e39bcbea08e2a7308928c28bea2f87d12d13aaae refs/tags/@paperclipai/adapter-claude-local@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+3e640fd63d378ef1acc2acccf313130d1373232c refs/tags/@paperclipai/adapter-claude-local@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+ed1efe0a7b7cdcd831a9dbe463a68fbb82f3a677 refs/tags/@paperclipai/adapter-claude-local@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+b470ec72212225689e1dd08fb558c97711e31e26 refs/tags/@paperclipai/adapter-codex-local@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+375c802d2c04d0a651764b38bf07981dcb874baa refs/tags/@paperclipai/adapter-codex-local@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+34af7983d59581769a88cd21dde80a2f522dac9f refs/tags/@paperclipai/adapter-codex-local@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+114a0fbb84151b8ec04fc448142c12d112388430 refs/tags/@paperclipai/adapter-codex-local@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+c77346e28ba420c015e20164ebfbf9fac8834bb1 refs/tags/@paperclipai/adapter-codex-local@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+01c34bfdca8ee63314c881ebc18b30bfc70b3cf7 refs/tags/@paperclipai/adapter-codex-local@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+1d850924061a612d31c357324d34fe4b8963fae8 refs/tags/@paperclipai/adapter-codex-local@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+38e2d32286fd3bf73bf92cef7e422eb65e2baf15 refs/tags/@paperclipai/adapter-codex-local@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+13e9f759c18f6705ebc3bcdb537a30b1fef0a83e refs/tags/@paperclipai/adapter-codex-local@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+36cd743fcb5bbde2ba049fd3a08c0f562eb31e51 refs/tags/@paperclipai/adapter-codex-local@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+a4cb5449f6a1a1c35fb7f73e31fdd6216cb239fa refs/tags/@paperclipai/adapter-codex-local@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+bcb01a699ef893547f8e3e3b864664f8eee8bae0 refs/tags/@paperclipai/adapter-codex-local@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+a134829f4b245d00a0c0c0195a92f260e7fa6c1c refs/tags/@paperclipai/adapter-codex-local@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+77cf1953472491ed69f55edab3c779828ffe30c1 refs/tags/@paperclipai/adapter-codex-local@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+2d81da6a13bada72bc41c032064d884535e5c755 refs/tags/@paperclipai/adapter-cursor-local@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+74e01f23cc57ce37b0512f59100f711bc93d52fe refs/tags/@paperclipai/adapter-cursor-local@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+bfa59f7c0cf0267f37ac129e585df2c3815be707 refs/tags/@paperclipai/adapter-cursor-local@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+b63af7d8438f54b12521d5854859ad08df5ff9c6 refs/tags/@paperclipai/adapter-cursor-local@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+12e8048dd3029ac11c976b0b6f91590a0df7c805 refs/tags/@paperclipai/adapter-cursor-local@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+1f96fbe06f9303e444ccb922a9bf7291cee5e04c refs/tags/@paperclipai/adapter-cursor-local@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+de46009b792f4e35b169dded314074b9fc39148f refs/tags/@paperclipai/adapter-cursor-local@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+7e78aca735188a89fe5ae6b9e15e6b0f1f34c67d refs/tags/@paperclipai/adapter-cursor-local@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+efc2fde0eae3580c479ed56866246aa23999cca8 refs/tags/@paperclipai/adapter-gemini-local@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+94fb8c0040e9baa2985f9b57809b8a7a4a360df2 refs/tags/@paperclipai/adapter-gemini-local@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+c869c5aa8df0a014f26958e0391ced6983cd381d refs/tags/@paperclipai/adapter-gemini-local@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+ffee7235f67a127cd6ca27b9a0f47d8e7551478b refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+fa7c842fb14766b89360c9945ecf43d0789d0724 refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+0eea90a11d430359841418177d491c10d686ebfa refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+33a73b93eaa69a02c65d1fca20fce91f740e85e6 refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+9fb61e20e26adc740c6e37abb75e09e90cce4676 refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+e7ebefbf4821d1d5b2645257ca09b731272582a9 refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+65552a3c14beb462e6d0234af02f95a8463ecf37 refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+985ca40d0a0abb3a2e89cc4a94c9f5226bc22d3b refs/tags/@paperclipai/adapter-openclaw-gateway@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+b8d61fbe616e92b2e6371234d1220b2275ea8162 refs/tags/@paperclipai/adapter-openclaw@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+9ee812bf588a2888953bafd14e5dfb95fc1ddf65 refs/tags/@paperclipai/adapter-openclaw@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+e3a634545590ddd6abe5a7fbf280cc318417467d refs/tags/@paperclipai/adapter-openclaw@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+0110eaf2aa0c3d09db9126c2203b415f391d7f6a refs/tags/@paperclipai/adapter-openclaw@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+a6c45795c5fed9542b1efc4f8948d83f8e481dda refs/tags/@paperclipai/adapter-openclaw@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+66c788bcfb85d9ad067b592abf98c937ad6fb160 refs/tags/@paperclipai/adapter-openclaw@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+e4f055e8fba994b56829a4f54b2286942b10d357 refs/tags/@paperclipai/adapter-opencode-local@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+f1912be9a94facb4847070ccfd036b3bc8dac183 refs/tags/@paperclipai/adapter-opencode-local@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+c0ca3c1eae989e8e9918b4dd9725f2a37866cab9 refs/tags/@paperclipai/adapter-opencode-local@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+e2c862e148dd46a63aeed5e83a2f6cc08b1205c7 refs/tags/@paperclipai/adapter-opencode-local@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+10d1dc69996d1cb598cb3f13ef546cbe49e8410a refs/tags/@paperclipai/adapter-opencode-local@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+c450ed8d3b5b7feffba7d2d42787670c700c86b2 refs/tags/@paperclipai/adapter-opencode-local@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+f05bc05621273776d70432c2bd30a643db915344 refs/tags/@paperclipai/adapter-opencode-local@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+631fcfa6f26d55d1120f6b9489511dcd5f5406f9 refs/tags/@paperclipai/adapter-opencode-local@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+ef1616edcf819b6e17587399a7039907175e3d93 refs/tags/@paperclipai/adapter-pi-local@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+8a2a47843cee604addfa537305b849f4e879a037 refs/tags/@paperclipai/adapter-pi-local@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+a730f0494b5e15b54b35672f9d14d264186f88ed refs/tags/@paperclipai/adapter-pi-local@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+22c64fee6ea583102482b2a986dfca2da5587654 refs/tags/@paperclipai/adapter-pi-local@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+874ed03b59674a03108f1e325f510965ba65964a refs/tags/@paperclipai/adapter-pi-local@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+51652ff8303ddfa5aef38291491177642fbe1ad4 refs/tags/@paperclipai/adapter-pi-local@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+0067de2eb27b6979be6f3218cb2247dd99ccfbb9 refs/tags/@paperclipai/adapter-pi-local@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+88febe4734c59e6c6695da533ef79e35e7f0cfb5 refs/tags/@paperclipai/adapter-pi-local@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+a26743cd9812925ae25f76260115c7c0adc8d799 refs/tags/@paperclipai/adapter-utils@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+6332e6f49eb5bb58cd495c0c5df998b1b59de187 refs/tags/@paperclipai/adapter-utils@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+8a546d4d31b932a9d7cf43bfe405c05cac8d3c84 refs/tags/@paperclipai/adapter-utils@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+157e744e3be64628b400cd44f8fff7d8d2e4db77 refs/tags/@paperclipai/adapter-utils@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+8dcafc04a39b4bf5b2c6789463c2d5b09737106e refs/tags/@paperclipai/adapter-utils@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+8fb3050e9f4ead8e16ced9a9f6b18ac2cd1d0609 refs/tags/@paperclipai/adapter-utils@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+fc7546f263d32d60ee94523bd5587313e7be095e refs/tags/@paperclipai/adapter-utils@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+1818aef43900fdcc014827b70e163f45d4a2d31e refs/tags/@paperclipai/adapter-utils@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+b6185d7ab71c1b3d92a4bdd150896a7dfa8de595 refs/tags/@paperclipai/adapter-utils@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+1058dca9186c1286021b98e2accf1277773e43ed refs/tags/@paperclipai/adapter-utils@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+65c3ff9ec27981fb57b7be127b2be62c07286d58 refs/tags/@paperclipai/adapter-utils@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+2e721598f845d68078dfe2b71237016042fe5ddc refs/tags/@paperclipai/adapter-utils@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+f7acae2354d68ff59dc06c586db0f3cf9f2c7398 refs/tags/@paperclipai/adapter-utils@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+d2f85458d7c4ca3665343c135a9e0e1c7d65aff7 refs/tags/@paperclipai/adapter-utils@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+1ce957f4f0d9c2eb9ce73b4dce6dd6d0071b1031 refs/tags/@paperclipai/db@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+505933c6e5b21996eb49bbdee03a4980709e4955 refs/tags/@paperclipai/db@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+1fcd11c07a29e71cd1c34715eecc109c642bbf63 refs/tags/@paperclipai/db@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+78adf9ca2e40d116035dea487d8377adc8ce5ebf refs/tags/@paperclipai/db@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+1713d13888d796757e0f8ff66656e265d38f149b refs/tags/@paperclipai/db@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+9df0dd867e089bfdfe1f49a59ee2ce70c95b11ee refs/tags/@paperclipai/db@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+1add828059977507f13fcf963e025834c788b498 refs/tags/@paperclipai/db@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+1c53f6c0f3052a7aaa19e37be6ef97f551b195d0 refs/tags/@paperclipai/db@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+0e6124f685ff46853fd83ba58c736399975aa328 refs/tags/@paperclipai/db@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+08a74557a241bef91fc7a085e301da05e5813c15 refs/tags/@paperclipai/db@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+25f006cc7e63317b60842d85749d7c6e5d89956c refs/tags/@paperclipai/db@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+1af65307fe9cf66e22f385a7b6876ebf783e487b refs/tags/@paperclipai/db@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+b6ba003d2acccc5b5a855f39649031f007d41770 refs/tags/@paperclipai/db@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+ed41702569b838ae8c42c213d26f4e2e420a7f62 refs/tags/@paperclipai/db@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+43331f945055ec42b4c29113e29f12f5720e0e3b refs/tags/@paperclipai/server@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+8c4d1ba4a1a1de288a61422d8fcd2adcc0285669 refs/tags/@paperclipai/server@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+a6aa76b6860048ebb6e04663358841f65d6e2d9b refs/tags/@paperclipai/server@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+4993fe081d49aa9425e67f980b086fdee0eb3ef2 refs/tags/@paperclipai/server@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+b904d32f8c502d4aacc0bba9a293223baceadf9a refs/tags/@paperclipai/server@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+c0ffd11d2c0ca9f5727d6c52e834d7299b6321f2 refs/tags/@paperclipai/server@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+19ab30c0ece9f96b8f098a3cffc4c51d69fa3800 refs/tags/@paperclipai/server@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+59e6e27a35a660ab85b7c4dcb1a4a6aee3d15640 refs/tags/@paperclipai/server@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+3f35283cf1fc1498d4fb4f8b80d4ca03e74275a3 refs/tags/@paperclipai/server@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+87ea661be9f4a807e2ceb3d9dd19ebe43501d8fb refs/tags/@paperclipai/server@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+d6f89081b94d3698f0928657b26444d78a148599 refs/tags/@paperclipai/server@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+ea52dc897c1ff23a297a9d28a259cbcb907a6085 refs/tags/@paperclipai/server@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+b0467fa2c77849900049c15ff18450ac4da09560 refs/tags/@paperclipai/server@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+a30207e8a1bb32636d42502291cea0d2d7c6f19c refs/tags/@paperclipai/server@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+3aa2f4c52a894315c5979c054007ed504e1de55a refs/tags/@paperclipai/shared@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+91f2b40954e28d9663990a2ccee33966fd71d658 refs/tags/@paperclipai/shared@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+ac2d60ca828760ae7b5997ea0fd95f53e634f3e7 refs/tags/@paperclipai/shared@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+a29fe0d5b1a37a264a6b069dee707c7475f4f56d refs/tags/@paperclipai/shared@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+4f9d8e93d0a0b7055ea4d57a94a00bb7f2e234b2 refs/tags/@paperclipai/shared@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+69e405dba13735b22a79cb13e8dfac0f0cef8530 refs/tags/@paperclipai/shared@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+67529ed56eaa710b8475c9fe3111e009057bf8dc refs/tags/@paperclipai/shared@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+ab494fde0a8e13196715aa02328b70e69dc620b0 refs/tags/@paperclipai/shared@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+eee490a47aba1fceac150a68d67e770bd79a740c refs/tags/@paperclipai/shared@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+5c6e14d8793e62894e93b1356cb4891d80b1e77f refs/tags/@paperclipai/shared@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+f878842a3978030892020988523a4440d03a11fe refs/tags/@paperclipai/shared@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+2c9dc9c25ff51ffec10da03ca0ca188e4febccfb refs/tags/@paperclipai/shared@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+d001b312fbbbf30be01b5a0769b179cafbd76d24 refs/tags/@paperclipai/shared@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+ef286c3118969e717a805f7ad8670e22e73bde67 refs/tags/@paperclipai/shared@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+f598a556dc68c4c483140e541613664fbe71015b refs/tags/canary/v2026.3.17-canary.3
+7730230aa97493191af1f275dc8e0c3376762e2b refs/tags/canary/v2026.3.18-canary.0
+493b0ca8d19f608edfb81479d14147550c7d0673 refs/tags/canary/v2026.318.0-canary.0
+0d9fabb6ec971566eb5b1ff055cf226c3812eeca refs/tags/canary/v2026.318.0-canary.1
+78c714c29ac9aa1a8ca85aebe48f7f1ee7e57e4d refs/tags/canary/v2026.318.0-canary.2
+731c9544b3a42bc8730c840a48ea05b550f07650 refs/tags/canary/v2026.318.1-canary.0
+1ac85d837a453d7d62ffdcbde42e3a8ae4d71f3a refs/tags/canary/v2026.318.1-canary.1
+fff0600b1d6c3f78983cf4d3f3510f721a803900 refs/tags/canary/v2026.319.0-canary.0
+1d1511e37c79beb3c1c51c6801a2bdf1c59071ed refs/tags/canary/v2026.319.0-canary.1
+b1c4b2e42058c3c8d154c88da367654233494662 refs/tags/canary/v2026.319.0-canary.2
+035cb8aec29802684a65fc17800b95c1b82232c9 refs/tags/canary/v2026.319.0-canary.3
+dfdd3784b9427fa426431ffb368258615d2e678c refs/tags/canary/v2026.320.0-canary.0
+3db2d33e4ca8a6a0d3f320c97d465c72ea9ae45b refs/tags/canary/v2026.320.0-canary.1
+f0b5130b807f4daeb984205a932a793eb9be91cb refs/tags/canary/v2026.320.0-canary.2
+abf48cbbf9d5cddd57b2ea4f63552f533749dc02 refs/tags/canary/v2026.320.0-canary.3
+a46dc4634baa990084c189c984dfd62a0750c538 refs/tags/canary/v2026.320.0-canary.4
+ae6aac044d1e7068e7055370b6c9c50d88680314 refs/tags/canary/v2026.320.0-canary.5
+f4803291b847ce79f21029644a6c3821d78b15b4 refs/tags/canary/v2026.320.0-canary.6
+036e2b52dbb536b68efb3b4ee7c875db7f596f99 refs/tags/canary/v2026.320.0-canary.7
+ebe00359d1face536817af9eb1b99f5f736b23d4 refs/tags/canary/v2026.321.0-canary.0
+93ba78362d702d168cf020b0f3d2ccc92ee74ea6 refs/tags/canary/v2026.321.0-canary.1
+640f527f8caa105d6e2b6c0934bdb52f1bd1bb98 refs/tags/canary/v2026.321.0-canary.2
+e3e7a92c77c05f90409da6c131a5bea7c53c6f59 refs/tags/canary/v2026.321.0-canary.3
+fdb20d5d083ab943fb3ae252390b3a5e626fc3a7 refs/tags/canary/v2026.321.0-canary.4
+8b4850aaea1664960a7481b3fcf05e4541eb3e0c refs/tags/canary/v2026.323.0-canary.0
+e6801123cac021531550316aa9dbd17b293c1d2c refs/tags/canary/v2026.323.0-canary.1
+1376fc8f44ed72a62cbc3b01b8ec51f38be870b7 refs/tags/canary/v2026.323.0-canary.2
+080c9e415d0342fc0619baf421b3ce34f22cbbb7 refs/tags/canary/v2026.323.0-canary.3
+119dd0eaa057e0bdbfb18b36c378b659dec56484 refs/tags/canary/v2026.323.0-canary.4
+3a79d94050e8aedf7b1878069357d5cd571bf4f3 refs/tags/canary/v2026.323.0-canary.5
+fa084e1a1622bcd2a0085e5a53ca1b2d5eff50d8 refs/tags/canary/v2026.324.0-canary.0
+f2637e6972ef47a3478400547c57da7cb54449d5 refs/tags/canary/v2026.324.0-canary.1
+fea892c8b37c35213a03dcd2649affa9a003b2cd refs/tags/canary/v2026.324.0-canary.10
+ff8b839f42a8a06d7df792d0bb68ead9b7e66451 refs/tags/canary/v2026.324.0-canary.11
+b1d12d2f3771c50f848f9edcf86b56bf2168573f refs/tags/canary/v2026.324.0-canary.12
+eeb7e1a91a75482d714e62ab45b35b9208e78c5b refs/tags/canary/v2026.324.0-canary.2
+f92d2c33263034599d1066028365c6b50ecfc3b5 refs/tags/canary/v2026.324.0-canary.3
+32c76e00125f64e80506062ae518e8218434046a refs/tags/canary/v2026.324.0-canary.4
+8ae954bb8f6458080c0395c558ccda521661de49 refs/tags/canary/v2026.324.0-canary.5
+59e29afab5c7a5749d51bbf8f7e092a51f9879f4 refs/tags/canary/v2026.324.0-canary.6
+331e1f0d06426b60747c076088977382e21c83b9 refs/tags/canary/v2026.324.0-canary.7
+d38d5e1a7b16adf41181b2e4f32bb59b34ade095 refs/tags/canary/v2026.324.0-canary.8
+03f44d008977615c48c2ee5f856e1ed763386789 refs/tags/canary/v2026.324.0-canary.9
+cbca599625e5195b03797bf89b4be036073c1206 refs/tags/canary/v2026.325.0-canary.0
+db3883d2e7e743db1625366b82c9d9e057855e14 refs/tags/canary/v2026.325.0-canary.1
+c5c6c62bd72225dcc9ecc3fb891e128fcb8c134d refs/tags/canary/v2026.326.0-canary.0
+6ebfc0ff3dabb75fcfac4ec469bab761497d80e1 refs/tags/canary/v2026.326.0-canary.1
+1a4ed8c953e7045bc400db731fc89f2517039cd3 refs/tags/canary/v2026.326.0-canary.2
+9e9eec9af6a19f685d747d37ac8247d670588396 refs/tags/canary/v2026.326.0-canary.3
+66aa65f8f7fbf5385b48090768748677a72ab586 refs/tags/canary/v2026.326.0-canary.4
+c6364149b1676f647048a86802c2c76c187d059c refs/tags/canary/v2026.326.0-canary.5
+dcb66eeae7d1f865829411ea6bf44bc80d3f6b9d refs/tags/canary/v2026.326.0-canary.6
+aa5b2be9076d7f0e2da0584b8857ea0e0cb78d01 refs/tags/canary/v2026.326.0-canary.7
+ca5659f734198d7609ee7e02fa4095ee49eed74b refs/tags/canary/v2026.402.0-canary.5
+82290451d46a86373feb18d4e38ab4a88279b80f refs/tags/canary/v2026.402.0-canary.6
+36049beeeacc54a79993aac05b8ae1dcf8ea580c refs/tags/canary/v2026.402.0-canary.7
+f843a45a84953a6691b919ed701c2180632f29fe refs/tags/canary/v2026.403.0-canary.0
+43fa9c3a9a17b9965e27bf6c21e5e7fba3a5ded3 refs/tags/canary/v2026.403.0-canary.1
+8adae848e4f9be916fe72dcdfc3bc3ac818e3f9c refs/tags/canary/v2026.403.0-canary.10
+dda63a4324ae99182fc5e73cba64d12654254a96 refs/tags/canary/v2026.403.0-canary.2
+931678db8361a8b925da8d08c5c6b5cd7e7837cb refs/tags/canary/v2026.403.0-canary.3
+422dd51a87ebc4ecbd0f3871e32f2b9a2ce5dbed refs/tags/canary/v2026.403.0-canary.4
+2ac40aba5641a5daed1160c89993c38028f1f1d4 refs/tags/canary/v2026.403.0-canary.5
+728fbdd199839a0a70b825ce603b3a09456e56c0 refs/tags/canary/v2026.403.0-canary.6
+aa256fee03c97f4c11e2c2c97ca52f633202d20e refs/tags/canary/v2026.403.0-canary.7
+f8452a452039e543047c613fd38f3dbf2ae90137 refs/tags/canary/v2026.403.0-canary.8
+ed95fc1ddae317ccf99e8ff53df19f730ae8404e refs/tags/canary/v2026.403.0-canary.9
+a07237779bd5391a4683a754ed95249d57a49b2c refs/tags/canary/v2026.404.0-canary.0
+d2026310166d0a0774011728f8e0089f4a5f777e refs/tags/canary/v2026.404.0-canary.1
+35f2fc72303a2da89ccf0313faa0a594fd9f088a refs/tags/canary/v2026.404.0-canary.2
+e75960f284c9435a4ed0574ef69620c4684ca8b9 refs/tags/canary/v2026.404.0-canary.3
+6c8569156c60ab28ce531e25adbe15e8d69ae770 refs/tags/canary/v2026.404.0-canary.4
+7036be3b839c86fef94c3780f3dbefa92f8b2003 refs/tags/paperclipai@0.2.2
+^52e936a77093cb667922e6e3bbaabbd95bd7d885
+fa4a40ebc3ce803820f9b31b952c98216638c8f8 refs/tags/paperclipai@0.2.3
+^925680f736ec99d7aeb0a79b4d9b1bb944d644f6
+d2475b6293c55d748c0f0f9af39dc316fad8d28d refs/tags/paperclipai@0.2.4
+^09d2ef1a37c9097b983a9705ff30f5c2225fc880
+1747cdd1d2c7f3546a8247bcc0e7a1b416c71b4a refs/tags/paperclipai@0.2.5
+^ab3b9ab19f7679e1b8023df1b55a442245fe5726
+7519a77965510532a72518a29c13325828e7f903 refs/tags/paperclipai@0.2.6
+^ea637110ac8ff4faa563f01be680a2376b1e354c
+5c557531e85b7a04aad0ce2834ca3903d4cecce4 refs/tags/paperclipai@0.2.7
+^59507f18ec98e906fc7244ebf6597096f6f422cf
+e60889e8a80dadcc3a85cfa0c5a11f4c219cb80c refs/tags/paperclipai@0.3.0
+^c672b71f7fe523a2f70420b2eb598aceb25d569a
+592ad6401e636ce00f2c7142f9a972a31f1d8c0f refs/tags/paperclipai@0.3.0-canary.0
+^31c947bf7fb1ef6aa6517098b73dc8732518976d
+fae4bc83e841916f290dd2222730c75a4b760944 refs/tags/paperclipai@0.3.0-canary.1
+^5dd1e6335a42d52128f532a37f07b7433cca21ae
+0d708b6953c0bacacd5a03f6c57b177852395b45 refs/tags/paperclipai@0.3.0-canary.2
+^c62266aa6aca7f2d07746e71894709b9009f52a3
+abfdcd08cd4616ecafdd0af57f4a4f85c473e5ae refs/tags/paperclipai@0.3.0-canary.3
+^64f5c3f8378f8107533ca8516b524f915d4a9810
+06b8084339883e67711502f0573e4eb4241b12cd refs/tags/paperclipai@0.3.1
+^964e04369ac3505579388078cebf6f7632d5916f
+14ec916eb8ba538475f5be0bcc657da2ed2473f8 refs/tags/paperclipai@0.3.1-canary.0
+^87c0bf9cdfa482889d18914e9d3b32b230779492
+4ce011c17318f5d1855d72e8bea2eac02a148889 refs/tags/paperclipai@0.3.1-canary.1
+^873535fbf0b4b133e2bb9c987c889763f8ee9b4b
+7e8908afa23d3c89558e4cd96ef2aa85692e447d refs/tags/v0.3.0
+63c62e3ada077bac45292f3d2779bd48a8831cda refs/tags/v0.3.1
+78c714c29ac9aa1a8ca85aebe48f7f1ee7e57e4d refs/tags/v2026.318.0
+db3883d2e7e743db1625366b82c9d9e057855e14 refs/tags/v2026.325.0
+a07237779bd5391a4683a754ed95249d57a49b2c refs/tags/v2026.403.0

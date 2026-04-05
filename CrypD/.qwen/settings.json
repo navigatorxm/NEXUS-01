@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl *)",
+      "Bash(bash)",
+      "Bash(source *)",
+      "Bash(free-code)",
+      "Bash(wt)",
+      "Bash(wsl *)",
+      "Bash(git commit *)"
+    ]
+  },
+  "$version": 3
+}

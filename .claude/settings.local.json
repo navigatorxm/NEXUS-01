@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh-keyscan -t rsa 144.126.221.242)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx pnpm:*)",
+      "Bash(tasklist)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/*/)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/aravi/AppData/Local/Temp/claude/D--NEXUS-01/30d8dd14-fe14-4d6c-b1cd-0c1eea91d86b/tasks/**)",
+      "Bash(done)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/projects/page.tsx)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/agentclaw/page.tsx)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/finance/page.tsx)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/web3/page.tsx)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/leads/page.tsx)",
+      "Bash(ls /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/projects/page.tsx /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/agentclaw/page.tsx /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/finance/page.tsx /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/web3/page.tsx /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/leads/page.tsx /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/socials/page.tsx /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/automations/page.tsx)",
+      "Bash(wc -l /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/projects/page.tsx)",
+      "Bash(taskkill /F /PID 12572)",
+      "Bash(ls -la /d/NEXUS-01/mdm/src/app/\\\\\\(dashboard\\\\\\)/)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //PID 17704 //F)",
+      "Bash(mcp__Claude_Preview__preview_start mdm:*)"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hire4sure",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start"],
+      "port": 3000,
+      "cwd": "hire4sure"
+    },
+    {
+      "name": "crypd",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start"],
+      "port": 3001,
+      "cwd": "CrypD/frontend"
+    },
+    {
+      "name": "cryptogod",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start"],
+      "port": 3002,
+      "cwd": "CryptoGod"
+    },
+    {
+      "name": "mdm",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3004,
+      "autoPort": true,
+      "cwd": "mdm"
+    }
+  ]
+}

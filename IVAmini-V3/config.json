@@ -1,0 +1,16 @@
+{
+    "dry_mode": true,
+    "environment": "dev",
+    "llm": {
+        "backend": "disabled",
+        "model": "none"
+    },
+    "voice": {
+        "enabled": false,
+        "require_mode": true
+    },
+    "logging": {
+        "enabled": true,
+        "level": "INFO"
+    }
+}
