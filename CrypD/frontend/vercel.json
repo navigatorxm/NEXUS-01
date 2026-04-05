@@ -1,0 +1,17 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "env": {
+    "NEXT_PUBLIC_CASHFREE_KEY": "@cashfree_key",
+    "CASHFREE_SECRET": "@cashfree_secret",
+    "CONTRACT_ADDRESS": "@contract_address",
+    "RPC_URL": "@rpc_url"
+  },
+  "domains": ["cryptod.space", "cryptod.online"],
+  "git": {
+    "deploymentEnabled": {
+      "main": true
+    }
+  }
+}
